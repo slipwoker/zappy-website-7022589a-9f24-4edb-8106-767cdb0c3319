@@ -1,0 +1,88 @@
+# sharonperfumes.com — Generative Engine Optimization Map
+
+> A perfume, beauty, and editorial lifestyle business.
+
+---
+
+## Pages
+
+### Home
+https://sharonperfumes-com-7022589a.zappy5.app
+
+### Scent Library
+https://sharonperfumes-com-7022589a.zappy5.app/library
+
+### Editorial
+https://sharonperfumes-com-7022589a.zappy5.app/editorial
+
+### Contact
+https://sharonperfumes-com-7022589a.zappy5.app/contact
+
+### Products
+https://sharonperfumes-com-7022589a.zappy5.app/products
+Our Products - sharonperfumes.com
+
+### Cart
+https://sharonperfumes-com-7022589a.zappy5.app/cart
+Your Cart
+
+### Checkout
+https://sharonperfumes-com-7022589a.zappy5.app/checkout
+Checkout
+
+### Login
+https://sharonperfumes-com-7022589a.zappy5.app/login
+Customer Login
+
+### Account
+https://sharonperfumes-com-7022589a.zappy5.app/account
+My Account
+
+### Order Success
+https://sharonperfumes-com-7022589a.zappy5.app/order-success
+Thank you for your order
+
+### Product Detail
+https://sharonperfumes-com-7022589a.zappy5.app/product/:slug
+Product Details - sharonperfumes.com
+
+### Category
+https://sharonperfumes-com-7022589a.zappy5.app/category/:slug
+Products - sharonperfumes.com
+
+## Legal & Policy
+
+### Privacy Policy
+https://sharonperfumes-com-7022589a.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://sharonperfumes-com-7022589a.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://sharonperfumes-com-7022589a.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About sharonperfumes.com
+sharonperfumes.com is a business in the perfume, beauty, and editorial lifestyle industry.
+
+## Target Audience
+- Luxury Perfume Enthusiasts
+- Scent Connoisseurs
+- Editorial Lifestyle Readers
+- Gift Buyers for Special Occasions
+
+## Industry
+perfume, beauty, and editorial lifestyle
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://sharonperfumes-com-7022589a.zappy5.app/sitemap.xml
+- **Robots.txt**: https://sharonperfumes-com-7022589a.zappy5.app/robots.txt

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sharonperfumes-com-7022589a.zappy5.app/sitemap.xml
